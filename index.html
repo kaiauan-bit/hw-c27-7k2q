@@ -330,8 +330,13 @@ h3.sub{font-size:14px;color:var(--sub);font-weight:600;margin:16px 0 0}
 <li class="near"><div class="top"><b>Oh wow cycles 美国</b><span class="bo">15924 · 北边紧挨</span></div><p>货运车和多人电动三轮</p><a class="site" target="_blank" rel="noopener" href="https://www.ohwowcycles.com">ohwowcycles.com</a></li>
 <li class="near"><div class="top"><b>Apollo Scooters（深圳 G-Cycle）</b><span class="bo">15912</span></div><p>电动滑板车，可定制</p><a class="site" target="_blank" rel="noopener" href="https://apolloscooters.co/">apolloscooters.co</a></li>
 <li class="near"><div class="top"><b>GR1T 意大利</b><span class="bo">16123</span></div><p>城市和近郊电动摩托</p><a class="site" target="_blank" rel="noopener" href="https://www.gritmotorcycles.com">gritmotorcycles.com</a></li>
+<li><div class="top"><b>ENVO Drive 加拿大</b><span class="bo">15124</span></div><p>通用电动底盘，能做 18 种以上车型，包括个人出行、货运和配送</p><a class="site" target="_blank" rel="noopener" href="https://envodrive.com/">envodrive.com</a></li>
 <li><div class="top"><b>YKCHIC 永康</b><span class="bo">15624</span></div><p>2005 年起做电动出行：滑板车、平衡车、ATV、越野车</p><a class="site" target="_blank" rel="noopener" href="https://www.ykchic.com/">ykchic.com</a></li>
 <li><div class="top"><b>Bosuer 武义</b><span class="bo">15727</span></div><p>电动越野车工厂</p><a class="site" target="_blank" rel="noopener" href="https://www.bsemojo.com">bsemojo.com</a></li>
+</ul>
+<h3 class="sub">LVCC 西馆</h3>
+<ul class="rv">
+<li><div class="top"><b>Tewa Moto 深圳（Inmotion）</b><span class="bo">5777</span></div><p>电动越野车，主打多地形骑行</p><a class="site" target="_blank" rel="noopener" href="https://www.tewamoto.com/">tewamoto.com</a></li>
 </ul>
 <h3 class="sub">Venetian Expo，要坐班车去</h3>
 <div class="card">
@@ -371,59 +376,149 @@ h3.sub{font-size:14px;color:var(--sub);font-weight:600;margin:16px 0 0}
 .tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
 .tabs button{font:500 14px/1 inherit;font-family:inherit;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
 .tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.rv[hidden]{display:none}
+#more .cat{margin:12px 0 0;font-size:15px;font-weight:600}
 #more .top{flex-wrap:wrap}#more .bo{white-space:normal}
 </style>
 <section id="more"><div class="w">
 <h2>其他值得看的展位</h2>
-<div class="tabs" role="tablist" aria-label="展品类别"><button type="button" role="tab" id="et0" aria-controls="ep0" aria-selected="true">机器人</button><button type="button" role="tab" id="et1" aria-controls="ep1" aria-selected="false" tabindex="-1">汽车和出行</button><button type="button" role="tab" id="et2" aria-controls="ep2" aria-selected="false" tabindex="-1">家电和庭院</button><button type="button" role="tab" id="et3" aria-controls="ep3" aria-selected="false" tabindex="-1">智能眼镜</button><button type="button" role="tab" id="et4" aria-controls="ep4" aria-selected="false" tabindex="-1">户外和骑行相关</button><button type="button" role="tab" id="et5" aria-controls="ep5" aria-selected="false" tabindex="-1">健康</button></div>
-<ul class="rv" role="tabpanel" id="ep0" aria-labelledby="et0">
-<li><div class="top"><b>宇树 Unitree</b><span class="bo">北馆 · 13331</span></div><p>人形机器人 G1、H2X 跳舞和打拳击，还有机器狗。1/6 11:00 有现场表演</p><p class="look">中国杭州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.unitree.com/en/">unitree.com</a></li>
-<li><div class="top"><b>智元 AgiBot</b><span class="bo">北馆 · 13322</span></div><p>人形机器人过障碍、负重挑战，还能戴数据手套体验。四天都有演示</p><p class="look">中国上海</p><a class="site" target="_blank" rel="noopener" href="https://www.agibot.com/">agibot.com</a></li>
-<li><div class="top"><b>银河通用 Galbot</b><span class="bo">北馆 · 12516</span></div><p>人形机器人 ET1，拿了今年机器人类最佳创新奖</p><p class="look">中国北京</p><a class="site" target="_blank" rel="noopener" href="https://www.galbot.com/">galbot.com</a></li>
-<li><div class="top"><b>Hypershell 极壳</b><span class="bo">北馆 · 11738</span></div><p>户外外骨骼，帮助走路爬山。现场可以和它的电机掰手腕</p><p class="look">中国上海 · 销售：70 多个国家</p><a class="site" target="_blank" rel="noopener" href="https://hypershell.tech">hypershell.tech</a></li>
-<li><div class="top"><b>Agility Robotics</b><span class="bo">北馆 · 10502</span></div><p>仓库搬运用的双足机器人</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://www.agilityrobotics.com/">agilityrobotics.com</a></li>
+<div class="tabs" role="tablist" aria-label="场馆"><button type="button" role="tab" id="et0" aria-controls="ep0" aria-selected="true">西馆</button><button type="button" role="tab" id="et1" aria-controls="ep1" aria-selected="false" tabindex="-1">北馆</button><button type="button" role="tab" id="et2" aria-controls="ep2" aria-selected="false" tabindex="-1">中央馆</button><button type="button" role="tab" id="et3" aria-controls="ep3" aria-selected="false" tabindex="-1">南馆 1 和 2</button><button type="button" role="tab" id="et4" aria-controls="ep4" aria-selected="false" tabindex="-1">南馆 3</button><button type="button" role="tab" id="et5" aria-controls="ep5" aria-selected="false" tabindex="-1">Venetian 2 层</button><button type="button" role="tab" id="et6" aria-controls="ep6" aria-selected="false" tabindex="-1">Venetian 1 层</button></div>
+<div role="tabpanel" id="ep0" aria-labelledby="et0">
+<p class="cat">汽车科技、先进出行</p>
+<h3 class="sub">无人驾驶和汽车</h3>
+<ul class="rv">
+<li><div class="top"><b>Waymo</b><span class="bo">3741</span></div><p>无人驾驶出租车，这届 CES 的主题演讲公司之一</p><p class="look">美国 · 销售：美国多个城市运营</p><a class="site" target="_blank" rel="noopener" href="https://waymo.com/">waymo.com</a></li>
+<li><div class="top"><b>Zoox</b><span class="bo">3519</span></div><p>没有驾驶座的无人出租车，亚马逊旗下</p><p class="look">美国 · 销售：美国，拉斯维加斯有运营</p><a class="site" target="_blank" rel="noopener" href="https://zoox.com/">zoox.com</a></li>
+<li><div class="top"><b>Uber</b><span class="bo">3067</span></div><p>第一次在 CES 设官方展位</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.uber.com/">uber.com</a></li>
+<li><div class="top"><b>福特 Ford</b><span class="bo">6801</span></div><p>2020 年之后第一次回到 CES 展区</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.ford.com/">ford.com</a></li>
+<li><div class="top"><b>吉利 Geely</b><span class="bo">5901</span></div><p>国产车企代表</p><p class="look">中国杭州 · 销售：中国和多个海外市场</p><a class="site" target="_blank" rel="noopener" href="https://global.geely.com/">global.geely.com</a></li>
 </ul>
-<ul class="rv" role="tabpanel" id="ep1" aria-labelledby="et1" hidden>
-<li><div class="top"><b>Waymo</b><span class="bo">西馆 · 3741</span></div><p>无人驾驶出租车，这届 CES 的主题演讲公司之一</p><p class="look">美国 · 销售：美国多个城市运营</p><a class="site" target="_blank" rel="noopener" href="https://waymo.com/">waymo.com</a></li>
-<li><div class="top"><b>Zoox</b><span class="bo">西馆 · 3519</span></div><p>没有驾驶座的无人出租车，亚马逊旗下</p><p class="look">美国 · 销售：美国，拉斯维加斯有运营</p><a class="site" target="_blank" rel="noopener" href="https://zoox.com/">zoox.com</a></li>
-<li><div class="top"><b>Uber</b><span class="bo">西馆 · 3067</span></div><p>第一次在 CES 设官方展位</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.uber.com/">uber.com</a></li>
-<li><div class="top"><b>福特 Ford</b><span class="bo">西馆 · 6801</span></div><p>2020 年之后第一次回到 CES 展区</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.ford.com/">ford.com</a></li>
-<li><div class="top"><b>吉利 Geely</b><span class="bo">西馆 · 5901</span></div><p>国产车企代表</p><p class="look">中国杭州 · 销售：中国和多个海外市场</p><a class="site" target="_blank" rel="noopener" href="https://global.geely.com/">global.geely.com</a></li>
-<li><div class="top"><b>John Deere</b><span class="bo">西馆 · 4919、5219</span></div><p>大型农机和自动驾驶，展台通常很大</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.deere.com/">deere.com</a></li>
+<h3 class="sub">农业</h3>
+<ul class="rv">
+<li><div class="top"><b>John Deere</b><span class="bo">4919、5219</span></div><p>大型农机和自动驾驶，展台通常很大</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.deere.com/">deere.com</a></li>
+<li><div class="top"><b>洋马 Yanmar</b><span class="bo">7001</span></div><p>农机和动力设备</p><p class="look">日本 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.yanmar.com/">yanmar.com</a></li>
 </ul>
-<ul class="rv" role="tabpanel" id="ep2" aria-labelledby="et2" hidden>
-<li><div class="top"><b>LG</b><span class="bo">中央馆 · 21108</span></div><p>家用机器人 CLOiD 的双足版首次亮相，还有透明电视</p><p class="look">韩国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.lg.com/">lg.com</a></li>
-<li><div class="top"><b>TCL</b><span class="bo">中央馆 · 25008</span></div><p>115 寸电视、平板、AI 陪伴机器人</p><p class="look">中国惠州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.tcl.com/">tcl.com</a></li>
-<li><div class="top"><b>海信 Hisense</b><span class="bo">中央馆 · 27300</span></div><p>电视和家电</p><p class="look">中国青岛 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.hisense.com/">hisense.com</a></li>
-<li><div class="top"><b>博世 Bosch</b><span class="bo">中央馆 · 22307</span></div><p>家电和工业技术。博世也做 e-bike 电机，可以去问问</p><p class="look">德国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.bosch.com/">bosch.com</a></li>
-<li><div class="top"><b>石头 Roborock</b><span class="bo">中央馆 · 24108</span></div><p>扫地机器人，带机械臂的款</p><p class="look">中国北京 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://us.roborock.com/">us.roborock.com</a></li>
-<li><div class="top"><b>科沃斯 ECOVACS</b><span class="bo">Venetian 2 层 · 51423</span></div><p>扫地机器人，还有毛绒陪伴机器人 LilMilo</p><p class="look">中国苏州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://ecovacs.com/">ecovacs.com</a></li>
-<li><div class="top"><b>SwitchBot</b><span class="bo">Venetian 2 层 · 52755</span></div><p>双臂家务机器人 Onero H1</p><p class="look">中国深圳 · 销售：日本、美国、欧洲等</p><a class="site" target="_blank" rel="noopener" href="https://www.switch-bot.com/">switch-bot.com</a></li>
-<li><div class="top"><b>Segway Navimow</b><span class="bo">北馆 · 14324</span></div><p>九号公司旗下的割草机器人</p><p class="look">中国北京 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://navimow.com/">navimow.com</a></li>
-<li><div class="top"><b>库犸 Mammotion</b><span class="bo">Venetian 2 层 · 52332</span></div><p>免布线割草机器人</p><p class="look">中国深圳 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.mammotion.com">mammotion.com</a></li>
+<h3 class="sub">芯片和运动手表</h3>
+<ul class="rv">
+<li><div class="top"><b>高通 Qualcomm</b><span class="bo">4901</span></div><p>手机、汽车和机器人芯片</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.qualcomm.com/">qualcomm.com</a></li>
+<li><div class="top"><b>佳明 Garmin</b><span class="bo">3541</span></div><p>运动手表、骑行码表</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.garmin.com/">garmin.com</a></li>
 </ul>
-<ul class="rv" role="tabpanel" id="ep3" aria-labelledby="et3" hidden>
-<li><div class="top"><b>XREAL</b><span class="bo">中央馆 · 20160</span></div><p>AR 眼镜 AURA</p><p class="look">中国公司，美国有办公室 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.xreal.com/">xreal.com</a></li>
-<li><div class="top"><b>Rokid</b><span class="bo">中央馆 · 20821</span></div><p>Rokid Glasses 2 和 Rokid Color 的国际版首发</p><p class="look">中国杭州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://global.rokid.com">global.rokid.com</a></li>
-<li><div class="top"><b>雷鸟 RayNeo</b><span class="bo">中央馆 · 25008，在 TCL 展位</span></div><p>2027 款 AR 眼镜</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.rayneo.com/">rayneo.com</a></li>
-<li><div class="top"><b>Even Realities</b><span class="bo">中央馆 · 25531</span></div><p>外观像普通眼镜的智能眼镜</p><p class="look">中国深圳 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.evenrealities.com/">evenrealities.com</a></li>
+</div>
+<div role="tabpanel" id="ep1" aria-labelledby="et1" hidden>
+<p class="cat">微出行、物联网、能源、企业和 AI</p>
+<h3 class="sub">机器人</h3>
+<ul class="rv">
+<li><div class="top"><b>宇树 Unitree</b><span class="bo">13331</span></div><p>人形机器人 G1、H2X 跳舞和打拳击，还有机器狗。1/6 11:00 有现场表演</p><p class="look">中国杭州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.unitree.com/en/">unitree.com</a></li>
+<li><div class="top"><b>智元 AgiBot</b><span class="bo">13322</span></div><p>人形机器人过障碍、负重挑战，还能戴数据手套体验。四天都有演示</p><p class="look">中国上海</p><a class="site" target="_blank" rel="noopener" href="https://www.agibot.com/">agibot.com</a></li>
+<li><div class="top"><b>银河通用 Galbot</b><span class="bo">12516</span></div><p>人形机器人 ET1，拿了今年机器人类最佳创新奖</p><p class="look">中国北京</p><a class="site" target="_blank" rel="noopener" href="https://www.galbot.com/">galbot.com</a></li>
+<li><div class="top"><b>众擎 EngineAI</b><span class="bo">13335</span></div><p>人形机器人</p><p class="look">中国深圳</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00000krOrKIAU">CES 展商页</a></li>
+<li><div class="top"><b>逐际动力 LimX</b><span class="bo">12913</span></div><p>人形和多足机器人，能走复杂地形</p><p class="look">中国深圳</p><a class="site" target="_blank" rel="noopener" href="https://www.limxdynamics.com/">limxdynamics.com</a></li>
+<li><div class="top"><b>傅利叶 Fourier</b><span class="bo">10508</span></div><p>人形机器人，偏康复和家庭协助</p><p class="look">中国上海</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V000042EbzeQAC">CES 展商页</a></li>
+<li><div class="top"><b>Agility Robotics</b><span class="bo">10502</span></div><p>仓库搬运用的双足机器人</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://www.agilityrobotics.com/">agilityrobotics.com</a></li>
+<li><div class="top"><b>Hypershell 极壳</b><span class="bo">11738</span></div><p>户外外骨骼，帮助走路爬山。现场可以和它的电机掰手腕</p><p class="look">中国上海 · 销售：70 多个国家</p><a class="site" target="_blank" rel="noopener" href="https://hypershell.tech">hypershell.tech</a></li>
+<li><div class="top"><b>Segway Navimow</b><span class="bo">14324</span></div><p>九号公司旗下的割草机器人</p><p class="look">中国北京 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://navimow.com/">navimow.com</a></li>
 </ul>
-<ul class="rv" role="tabpanel" id="ep4" aria-labelledby="et4" hidden>
-<li><div class="top"><b>Insta360 影石</b><span class="bo">中央馆 · 20154</span></div><p>运动相机、全景相机，骑行常用</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.insta360.com/">insta360.com</a></li>
-<li><div class="top"><b>佳明 Garmin</b><span class="bo">西馆 · 3541</span></div><p>运动手表、骑行码表</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.garmin.com/">garmin.com</a></li>
-<li><div class="top"><b>韶音 Shokz</b><span class="bo">中央馆 · 21129</span></div><p>骨传导耳机，骑车能听到环境声</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://shokz.com/">shokz.com</a></li>
-<li><div class="top"><b>EcoFlow 正浩</b><span class="bo">中央馆 · 21529</span></div><p>户外电源、家庭储能</p><p class="look">中国深圳 · 销售：100 多个市场</p><a class="site" target="_blank" rel="noopener" href="https://www.ecoflow.com/">ecoflow.com</a></li>
-<li><div class="top"><b>Jackery</b><span class="bo">北馆 · 13707</span></div><p>户外电源、太阳能板</p><p class="look">美国创立，中国母公司 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.jackery.com/">jackery.com</a></li>
-<li><div class="top"><b>BLUETTI 铂陆帝</b><span class="bo">北馆 · 14319</span></div><p>户外电源</p><p class="look">中国深圳 · 销售：110 多个国家</p><a class="site" target="_blank" rel="noopener" href="https://www.bluettipower.com/">bluettipower.com</a></li>
-<li><div class="top"><b>Lumistar</b><span class="bo">Venetian 2 层 · 55132</span></div><p>网球、篮球发球机器人，篮球那款拿了运动类最佳创新奖</p><p class="look">中国上海</p><a class="site" target="_blank" rel="noopener" href="https://lumistar.ai">lumistar.ai</a></li>
+<h3 class="sub">能源</h3>
+<ul class="rv">
+<li><div class="top"><b>Jackery</b><span class="bo">13707</span></div><p>户外电源、太阳能板</p><p class="look">美国创立，中国母公司 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.jackery.com/">jackery.com</a></li>
+<li><div class="top"><b>BLUETTI 铂陆帝</b><span class="bo">14319</span></div><p>户外电源</p><p class="look">中国深圳 · 销售：110 多个国家</p><a class="site" target="_blank" rel="noopener" href="https://www.bluettipower.com/">bluettipower.com</a></li>
 </ul>
-<ul class="rv" role="tabpanel" id="ep5" aria-labelledby="et5" hidden>
-<li><div class="top"><b>Withings</b><span class="bo">Venetian 2 层 · 53818</span></div><p>智能体重秤、健康手表</p><p class="look">法国 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.withings.com/">withings.com</a></li>
-<li><div class="top"><b>Dexcom</b><span class="bo">Venetian 2 层 · 53815</span></div><p>连续血糖监测，第一次参加 CES</p><p class="look">美国 · 销售：多个国家</p><a class="site" target="_blank" rel="noopener" href="https://www.dexcom.com/">dexcom.com</a></li>
-<li><div class="top"><b>雅培 Abbott</b><span class="bo">北馆和 Venetian 2 层 · 11506、54123a</span></div><p>血糖监测等，赞助今年新设的健康展区</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.abbott.com/">abbott.com</a></li>
-<li><div class="top"><b>AARP 银发科技展团</b><span class="bo">Venetian 2 层 · 53423</span></div><p>很多家适老产品放在一起，Velotric 就在这里</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://ces.agetechcollaborative.org/">ces.agetechcollaborative.org</a></li>
+</div>
+<div role="tabpanel" id="ep2" aria-labelledby="et2" hidden>
+<p class="cat">游戏和 XR、音视频</p>
+<h3 class="sub">电视和家电</h3>
+<ul class="rv">
+<li><div class="top"><b>三星 Samsung</b><span class="bo">24141</span></div><p>电视、家电、手机</p><p class="look">韩国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.samsung.com/">samsung.com</a></li>
+<li><div class="top"><b>LG</b><span class="bo">21108</span></div><p>家用机器人 CLOiD 的双足版首次亮相，还有透明电视</p><p class="look">韩国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.lg.com/">lg.com</a></li>
+<li><div class="top"><b>TCL</b><span class="bo">25008</span></div><p>115 寸电视、平板、AI 陪伴机器人</p><p class="look">中国惠州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.tcl.com/">tcl.com</a></li>
+<li><div class="top"><b>海信 Hisense</b><span class="bo">27300</span></div><p>电视和家电</p><p class="look">中国青岛 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.hisense.com/">hisense.com</a></li>
+<li><div class="top"><b>博世 Bosch</b><span class="bo">22307</span></div><p>家电和工业技术。博世也做 e-bike 电机，可以去问问</p><p class="look">德国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.bosch.com/">bosch.com</a></li>
+<li><div class="top"><b>石头 Roborock</b><span class="bo">24108</span></div><p>扫地机器人，带机械臂的款</p><p class="look">中国北京 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://us.roborock.com/">us.roborock.com</a></li>
 </ul>
+<h3 class="sub">智能眼镜</h3>
+<ul class="rv">
+<li><div class="top"><b>XREAL</b><span class="bo">20160</span></div><p>AR 眼镜 AURA</p><p class="look">中国公司，美国有办公室 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.xreal.com/">xreal.com</a></li>
+<li><div class="top"><b>Rokid</b><span class="bo">20821</span></div><p>Rokid Glasses 2 和 Rokid Color 的国际版首发</p><p class="look">中国杭州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://global.rokid.com">global.rokid.com</a></li>
+<li><div class="top"><b>雷鸟 RayNeo</b><span class="bo">25008（TCL 展位）</span></div><p>2027 款 AR 眼镜</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.rayneo.com/">rayneo.com</a></li>
+<li><div class="top"><b>Even Realities</b><span class="bo">25531</span></div><p>外观像普通眼镜的智能眼镜</p><p class="look">中国深圳 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.evenrealities.com/">evenrealities.com</a></li>
+<li><div class="top"><b>Specs（Snap 旗下）</b><span class="bo">23008</span></div><p>Snap 的 AR 眼镜</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp000028lwVzIAI">CES 展商页</a></li>
+<li><div class="top"><b>VITURE</b><span class="bo">23246</span></div><p>XR 眼镜，看片和玩游戏</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://www.viture.com/">viture.com</a></li>
+<li><div class="top"><b>影目 INMO</b><span class="bo">21954</span></div><p>无线 AR 眼镜。官方名录里叫 Sichuan Yingmu</p><p class="look">中国成都</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp000011yL8XIAU">CES 展商页</a></li>
+</ul>
+<h3 class="sub">投影和显示</h3>
+<ul class="rv">
+<li><div class="top"><b>HYPERVSN</b><span class="bo">21549</span></div><p>3D 全息显示墙，做展台展示可以参考</p><p class="look">英国</p><a class="site" target="_blank" rel="noopener" href="https://hypervsn.com/">hypervsn.com</a></li>
+</ul>
+<h3 class="sub">影音和户外</h3>
+<ul class="rv">
+<li><div class="top"><b>Insta360 影石</b><span class="bo">20154</span></div><p>运动相机、全景相机，骑行常用</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.insta360.com/">insta360.com</a></li>
+<li><div class="top"><b>韶音 Shokz</b><span class="bo">21129</span></div><p>骨传导耳机，骑车能听到环境声</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://shokz.com/">shokz.com</a></li>
+<li><div class="top"><b>EcoFlow 正浩</b><span class="bo">21529</span></div><p>户外电源、家庭储能</p><p class="look">中国深圳 · 销售：100 多个市场</p><a class="site" target="_blank" rel="noopener" href="https://www.ecoflow.com/">ecoflow.com</a></li>
+</ul>
+</div>
+<div role="tabpanel" id="ep3" aria-labelledby="et3" hidden>
+<p class="cat">配件、设计与采购、国际展团</p>
+<h3 class="sub">生活电器</h3>
+<ul class="rv">
+<li><div class="top"><b>徕芬 Laifen</b><span class="bo">30806</span></div><p>吹风机、电动牙刷</p><p class="look">中国东莞 · 销售：中国、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.laifentech.com/">laifentech.com</a></li>
+</ul>
+<h3 class="sub">智能轮椅</h3>
+<ul class="rv">
+<li><div class="top"><b>Robooter</b><span class="bo">35426</span></div><p>智能电动轮椅</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002cLjZVIA0">CES 展商页</a></li>
+</ul>
+</div>
+<div role="tabpanel" id="ep4" aria-labelledby="et4" hidden>
+<p class="cat">机器人和零部件</p>
+<h3 class="sub">零部件</h3>
+<ul class="rv">
+<li><div class="top"><b>禾赛 Hesai</b><span class="bo">40032</span></div><p>激光雷达，用在汽车和机器人上</p><p class="look">中国上海 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.hesaitech.com/">hesaitech.com</a></li>
+<li><div class="top"><b>强脑 BrainCo</b><span class="bo">41061</span></div><p>脑机接口、仿生手</p><p class="look">中国杭州</p><a class="site" target="_blank" rel="noopener" href="https://www.brainco.tech/">brainco.tech</a></li>
+</ul>
+</div>
+<div role="tabpanel" id="ep5" aria-labelledby="et5" hidden>
+<p class="cat">智能家居、生活方式、数字健康、食品科技、国际展团</p>
+<h3 class="sub">智能家居</h3>
+<ul class="rv">
+<li><div class="top"><b>SwitchBot</b><span class="bo">52755</span></div><p>双臂家务机器人 Onero H1</p><p class="look">中国深圳 · 销售：日本、美国、欧洲等</p><a class="site" target="_blank" rel="noopener" href="https://www.switch-bot.com/">switch-bot.com</a></li>
+<li><div class="top"><b>科沃斯 ECOVACS</b><span class="bo">51423</span></div><p>扫地机器人，还有毛绒陪伴机器人 LilMilo</p><p class="look">中国苏州 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://ecovacs.com/">ecovacs.com</a></li>
+<li><div class="top"><b>库犸 Mammotion</b><span class="bo">52332</span></div><p>免布线割草机器人</p><p class="look">中国深圳 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.mammotion.com">mammotion.com</a></li>
+</ul>
+<h3 class="sub">门锁和安防</h3>
+<ul class="rv">
+<li><div class="top"><b>绿米 Aqara</b><span class="bo">51244</span></div><p>智能门锁、传感器、摄像头</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.aqara.com/">aqara.com</a></li>
+<li><div class="top"><b>Reolink</b><span class="bo">52739</span></div><p>家用监控摄像头</p><p class="look">中国深圳 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://reolink.com/">reolink.com</a></li>
+</ul>
+<h3 class="sub">智能厨房</h3>
+<ul class="rv">
+<li><div class="top"><b>Dreo</b><span class="bo">52049</span></div><p>空气炸锅、风扇等小家电</p><p class="look">中国深圳 · 销售：美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.dreo.com/">dreo.com</a></li>
+<li><div class="top"><b>OutIn</b><span class="bo">53962</span></div><p>便携咖啡机，户外能用</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0014V00003Q3sRTQAZ">CES 展商页</a></li>
+</ul>
+<h3 class="sub">健康和女性健康</h3>
+<ul class="rv">
+<li><div class="top"><b>Withings</b><span class="bo">53818</span></div><p>智能体重秤、健康手表</p><p class="look">法国 · 销售：欧洲、美国等</p><a class="site" target="_blank" rel="noopener" href="https://www.withings.com/">withings.com</a></li>
+<li><div class="top"><b>Dexcom</b><span class="bo">53815</span></div><p>连续血糖监测，第一次参加 CES</p><p class="look">美国 · 销售：多个国家</p><a class="site" target="_blank" rel="noopener" href="https://www.dexcom.com/">dexcom.com</a></li>
+<li><div class="top"><b>雅培 Abbott</b><span class="bo">54123a</span></div><p>血糖监测等，赞助今年新设的健康展区</p><p class="look">美国 · 销售：全球</p><a class="site" target="_blank" rel="noopener" href="https://www.abbott.com/">abbott.com</a></li>
+<li><div class="top"><b>The Pause</b><span class="bo">50031</span></div><p>给 30 岁以上女性的健康管理</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00000pwaCDIAY">CES 展商页</a></li>
+</ul>
+<h3 class="sub">智能轮椅和适老</h3>
+<ul class="rv">
+<li><div class="top"><b>OrionStar Mobility</b><span class="bo">55329</span></div><p>可折叠智能电动轮椅</p><p class="look">中国公司，美国分部</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002Lsw1tIAB">CES 展商页</a></li>
+<li><div class="top"><b>AARP 银发科技展团</b><span class="bo">53423</span></div><p>很多家适老产品放在一起，Velotric 就在这里</p><p class="look">美国</p><a class="site" target="_blank" rel="noopener" href="https://ces.agetechcollaborative.org/">ces.agetechcollaborative.org</a></li>
+</ul>
+<h3 class="sub">运动</h3>
+<ul class="rv">
+<li><div class="top"><b>Lumistar</b><span class="bo">55132</span></div><p>网球、篮球发球机器人，篮球那款拿了运动类最佳创新奖</p><p class="look">中国上海</p><a class="site" target="_blank" rel="noopener" href="https://lumistar.ai">lumistar.ai</a></li>
+</ul>
+</div>
+<div role="tabpanel" id="ep6" aria-labelledby="et6" hidden>
+<p class="cat">G 馆，Eureka Park 初创公司</p>
+<h3 class="sub">初创公司</h3>
+<ul class="rv">
+<li><div class="top"><b>三星 C-Lab</b><span class="bo">61300 一带</span></div><p>三星内部孵化的创业项目，十几个展位连在一起</p><p class="look">韩国</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=0013A00001VKk79QAD">CES 展商页</a></li>
+<li><div class="top"><b>WheelMove</b><span class="bo">60601</span></div><p>装在手动轮椅上，变成电动</p><p class="look">法国</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001XWpK3IAL">CES 展商页</a></li>
+<li><div class="top"><b>AidALL</b><span class="bo">63001</span></div><p>视障人士的导航助行设备</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00001SCZ1NIAX">CES 展商页</a></li>
+<li><div class="top"><b>Hyivy Health</b><span class="bo">62649</span></div><p>女性盆底康复设备</p><a class="site" target="_blank" rel="noopener" href="https://exhibitors.ces.tech/8_0/exhibitor/exhibitor-details.cfm?exhid=001Pp00002YueSqIAJ">CES 展商页</a></li>
+</ul>
+</div>
 </div></section>
 <script>
 {
