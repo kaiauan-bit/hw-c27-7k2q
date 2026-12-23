@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="robots" content="noindex, nofollow">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>HITWAY CES 2027 展会信息</title>
 <meta name="claude:search" content="A compact Chinese-language team guide for an e-bike exhibitor at CES 2027 in Las Vegas, built for reading on a phone. It shows the booth location in LVCC North Hall, an interactive bilingual campus map with a Chinese and English switch, badge pickup times, parking and commute options, and a list of competing e-mobility exhibitors with booth numbers. Read-only trade show cheat sheet or exhibitor briefing.">
 <style>
@@ -48,9 +48,22 @@ header .lead{margin-top:2px}
 <div><b>隔壁 15916</b>DYU，直接竞品</div>
 </div>
 </header>
-<nav><div class="w">
-<a href="#booth">展位</a><a href="#campus">园区地图</a><a href="#time">时间和胸牌</a><a href="#stay">通勤停车</a><a href="#rivals">竞品</a><a href="#more">值得看</a><a href="#links">链接</a>
-</div></nav>
+<nav aria-label="页面导航"><div class="w"><a href="#booth"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.800 12 21 12 21z"/><circle cx="12" cy="9.500" r="2.500"/></svg><span class="lg">展位</span><span class="sm">展位</span></a><a href="#campus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6.500v13.500l6-2.500 6 2.500 6-2.500V4l-6 2.500z"/><path d="M9 4v13.500M15 6.500V20"/></svg><span class="lg">园区地图</span><span class="sm">地图</span></a><a href="#time"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.500"/><path d="M12 7v5l3.500 2"/></svg><span class="lg">时间和胸牌</span><span class="sm">时间</span></a><a href="#stay"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M10 16.500v-9h3a2.750 2.750 0 0 1 0 5.500h-3"/></svg><span class="lg">通勤停车</span><span class="sm">停车</span></a><a href="#rivals"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="16" r="3.500"/><circle cx="18" cy="16" r="3.500"/><path d="M6 16l4-7h5l3 7M10 9l3.500 7H6M15 9l-1-3h2.500"/></svg><span class="lg">竞品</span><span class="sm">竞品</span></a><a href="#more"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 4 2.500 5.200 5.700.8-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.8z"/></svg><span class="lg">值得看</span><span class="sm">值得看</span></a><a href="#links" class="dk"><span class="lg">链接</span></a></div></nav>
+<style>
+nav svg,nav .sm{display:none}
+nav a[aria-current]{color:var(--ink);font-weight:600}
+@media(max-width:719px){
+html{scroll-padding-top:8px}
+body{padding-bottom:calc(62px + env(safe-area-inset-bottom))}
+nav{position:fixed;top:auto;bottom:0;left:0;right:0;z-index:20;background:#fff;border-bottom:0;border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav .w{padding:0 4px;gap:0;overflow:visible}
+nav a{flex:1 1 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:4px 0;font-size:11px;line-height:1.3;border-radius:0}
+nav a:hover{background:none}
+nav svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+nav .sm{display:block}nav .lg,nav .dk{display:none}
+nav a[aria-current]{color:var(--em)}
+}
+</style>
 
 <style>
 .map{position:relative;aspect-ratio:4/5;max-height:560px;margin:12px auto 6px;background:#f3f4f6;border:1px solid var(--line);border-radius:10px;width:100%;max-width:480px}
@@ -372,10 +385,14 @@ h3.sub{font-size:14px;color:var(--sub);font-weight:600;margin:16px 0 0}
 </div></section>
 
 <style>
-.tabs{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
-.tabs button{font:500 14px/1 inherit;font-family:inherit;min-height:40px;padding:0 13px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink);cursor:pointer}
-.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-#more .cat{margin:12px 0 0;font-size:15px;font-weight:600}
+.tabs{position:sticky;top:51px;z-index:4;display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;margin:8px -14px 0;padding:0 14px;background:var(--bg);border-bottom:1px solid var(--line)}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{flex:none;font-family:inherit;font-size:15px;line-height:1;min-height:46px;padding:0 10px;border:0;border-bottom:2.5px solid transparent;background:none;color:var(--sub);cursor:pointer;white-space:nowrap}
+.tabs button[aria-selected=true]{color:var(--ink);font-weight:600;border-bottom-color:var(--em)}
+.tabs button:focus-visible{outline-offset:-3px}
+#more [role=tabpanel]{min-height:45vh;padding-top:12px}
+@media(max-width:719px){.tabs{top:0}}
+#more .cat{margin:0;font-size:15px;font-weight:600}
 #more .top{flex-wrap:wrap}#more .bo{white-space:normal}
 </style>
 <section id="more"><div class="w">
@@ -522,7 +539,10 @@ h3.sub{font-size:14px;color:var(--sub);font-weight:600;margin:16px 0 0}
 <script>
 {
 const t=[...document.querySelectorAll('#more [role=tab]')];
-const pick=i=>t.forEach((b,k)=>{const on=k===i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById('ep'+k).hidden=!on});
+const bar=document.querySelector('#more .tabs');
+const pick=i=>{t.forEach((b,k)=>{const on=k===i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById('ep'+k).hidden=!on});
+bar.scrollLeft=t[i].offsetLeft-(bar.clientWidth-t[i].offsetWidth)/2;
+const stick=parseFloat(getComputedStyle(bar).top),d=document.getElementById('ep'+i).getBoundingClientRect().top-stick-bar.offsetHeight;if(d<0)scrollBy(0,d)};
 t.forEach((b,i)=>{b.onclick=()=>pick(i);b.onkeydown=e=>{const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){const n=(i+d+t.length)%t.length;pick(n);t[n].focus()}}});
 }
 </script>
@@ -650,5 +670,14 @@ setLang(l0);
 }
 </script>
 
+<script>
+{
+const a=[...document.querySelectorAll('nav a')],s=a.map(x=>document.querySelector(x.getAttribute('href')));let q=0;
+const f=()=>{q=0;const y=innerHeight*.35;let k=-1;s.forEach((e,i)=>{if(e&&e.getBoundingClientRect().top<=y)k=i});
+if(innerWidth<720&&k===a.length-1)k--;
+a.forEach((x,i)=>i===k?x.setAttribute('aria-current','true'):x.removeAttribute('aria-current'))};
+addEventListener('scroll',()=>{q||(q=requestAnimationFrame(f))},{passive:true});addEventListener('resize',f);f();
+}
+</script>
 </body>
 </html>
